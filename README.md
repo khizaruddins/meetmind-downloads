@@ -54,6 +54,8 @@ If you encounter any issues, please report them through the repository's **Issue
 [Meetmind-macOSArm.dmg](https://github.com/khizaruddins/meetmind-downloads/releases/download/untagged-838ad380516d47948b0e/MeetMind-macOS-arm64.dmg)
 
 [Meetmind-windows-x64.exe](https://github.com/khizaruddins/meetmind-downloads/releases/download/untagged-838ad380516d47948b0e/MeetMind-Windows-x64-Setup.exe)
+
+
 **Thank you for using MeetMind. 🎙️**
 
 © MeetMind — Official Desktop Release
