@@ -59,4 +59,4 @@ app first, then the extension.
 ## Problems
 
 Report issues in this repository's **Issues** tab and include your OS, the MeetMind
-version (Settings → About) and what you were doing.
+version and what you were doing.
