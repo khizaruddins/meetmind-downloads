@@ -1,61 +1,62 @@
-# meetmind-downloads
-# MeetMind Desktop
+# MeetMind Desktop downloads
 
-MeetMind is a modern desktop application designed to help you capture, record, and manage your meeting and screen content with ease.
+MeetMind records, captures and organises your meetings and screen content.
+This repository hosts the official desktop installers. Builds are produced by
+CI from [meetmind-desktop](https://github.com/khizaruddins/meetmind-desktop)
+and attached to [Releases](https://github.com/khizaruddins/meetmind-downloads/releases).
 
-## 🚀 What's Included
+## Download the latest version
 
-This release provides official desktop builds for:
-
-- 🪟 **Windows** — x64 installer
-- 🍎 **macOS** — Apple Silicon (ARM64)
-- 🐧 **Linux** — Debian package and AppImage
-
-## 📦 Downloads
-
-Choose the installer that matches your operating system:
-
-| Platform | File |
+| Platform | Download |
 |---|---|
-| 🪟 Windows | `MeetMind-Windows-x64-Setup.exe` |
-| 🍎 macOS | `MeetMind-macOS-arm64.dmg` |
-| 🐧 Linux | `MeetMind-Linux-amd64.deb` |
-| 🐧 Linux | `MeetMind-Linux-x86_64.AppImage` |
+| 🪟 Windows 10/11 (x64) | [MeetMind-Windows-x64-Setup.exe](https://github.com/khizaruddins/meetmind-downloads/releases/latest/download/MeetMind-Windows-x64-Setup.exe) |
+| 🍎 macOS, Apple Silicon (M1 and later) | [MeetMind-macOS-arm64.dmg](https://github.com/khizaruddins/meetmind-downloads/releases/latest/download/MeetMind-macOS-arm64.dmg) |
+| 🍎 macOS, Intel | [MeetMind-macOS-x64.dmg](https://github.com/khizaruddins/meetmind-downloads/releases/latest/download/MeetMind-macOS-x64.dmg) |
+| 🐧 Linux, Debian/Ubuntu 22.04 | [MeetMind-Linux-amd64.deb](https://github.com/khizaruddins/meetmind-downloads/releases/latest/download/MeetMind-Linux-amd64.deb) |
+| 🐧 Linux, any distro | [MeetMind-Linux-x86_64.AppImage](https://github.com/khizaruddins/meetmind-downloads/releases/latest/download/MeetMind-Linux-x86_64.AppImage) |
 
-## 🔐 File Verification
+These links always point at the newest published release. Older versions are on the
+[Releases page](https://github.com/khizaruddins/meetmind-downloads/releases).
 
-A `SHA256SUMS.txt` file is included with this release so you can verify the integrity of the downloaded installers.
+Installed apps update themselves: MeetMind checks for a new version at start-up and
+offers to install it.
 
-## ⚡ Installation
+## Verify your download
 
-### Windows
-Download the `.exe` installer and follow the installation wizard.
+Each release includes `SHA256SUMS.txt`.
 
-### macOS
-Download the `.dmg` file, open it, and drag **MeetMind** into your Applications folder.
+```sh
+# macOS / Linux
+shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
-### Linux — Debian/Ubuntu
-Install the `.deb` package using your preferred package manager.
+# Windows (PowerShell)
+Get-FileHash .\MeetMind-Windows-x64-Setup.exe -Algorithm SHA256
+```
 
-### Linux — AppImage
-Download the AppImage, make it executable, and launch it.
+Compare the printed hash with the line for your file in `SHA256SUMS.txt`.
 
-## 📝 Release Notes
+Windows installers are signed, and macOS apps are signed with a Developer ID and
+notarized by Apple, so neither should show an "unknown publisher" warning. If you
+see one, don't run the file, and report it in Issues.
 
-This release contains the latest stable MeetMind desktop build and platform-specific installers.
+## Install
 
-If you encounter any issues, please report them through the repository's **Issues** section.
+**Windows:** run the `.exe` and follow the installer.
 
----
-[Meetmind-linux-amd64.deb](https://github.com/khizaruddins/meetmind-downloads/releases/download/untagged-838ad380516d47948b0e/MeetMind-Linux-amd64.deb)
+**macOS:** open the `.dmg` and drag **MeetMind** into Applications. On first use,
+allow Screen Recording and Microphone access in System Settings → Privacy & Security.
 
-[Meetmind-linux-x86.AppImage](https://github.com/khizaruddins/meetmind-downloads/releases/download/untagged-838ad380516d47948b0e/MeetMind-Linux-x86_64.AppImage)
+**Debian/Ubuntu:** `sudo apt install ./MeetMind-Linux-amd64.deb`
 
-[Meetmind-macOSArm.dmg](https://github.com/khizaruddins/meetmind-downloads/releases/download/untagged-838ad380516d47948b0e/MeetMind-macOS-arm64.dmg)
+**AppImage:** `chmod +x MeetMind-Linux-x86_64.AppImage && ./MeetMind-Linux-x86_64.AppImage`
 
-[Meetmind-windows-x64.exe](https://github.com/khizaruddins/meetmind-downloads/releases/download/untagged-838ad380516d47948b0e/MeetMind-Windows-x64-Setup.exe)
+## Browser extension
 
+Automatic Google Meet detection needs the MeetMind extension for Chrome or Edge.
+The desktop app registers itself with the browser when it starts, so install the
+app first, then the extension.
 
-**Thank you for using MeetMind. 🎙️**
+## Problems
 
-© MeetMind — Official Desktop Release
+Report issues in this repository's **Issues** tab and include your OS, the MeetMind
+version (Settings → About) and what you were doing.
