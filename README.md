@@ -7,7 +7,17 @@ and attached to [Releases](https://github.com/khizaruddins/meetmind-downloads/re
 
 ## Download the latest version
 
-These links always point at the newest published release. Older versions are on the
+### macOS
+
+| Mac | Download |
+|---|---|
+| 🍎 Apple Silicon (M1, M2, M3, M4 and later) | [meetmind-macos-arm64.zip](https://github.com/user-attachments/files/36212142/meetmind-macos-arm64.zip) |
+| 🍎 Intel | [meetmind-macos-x64.zip](https://github.com/user-attachments/files/36212176/meetmind-macos-x64.zip) |
+
+Not sure which Mac you have? Open  → **About This Mac**: "Chip: Apple M…" means
+Apple Silicon, "Processor: Intel…" means Intel. Each zip contains the `.dmg` installer.
+
+Older versions are on the
 [Releases page](https://github.com/khizaruddins/meetmind-downloads/releases).
 
 Installed apps update themselves: MeetMind checks for a new version at start-up and
@@ -27,16 +37,17 @@ Get-FileHash .\MeetMind-Windows-x64-Setup.exe -Algorithm SHA256
 
 Compare the printed hash with the line for your file in `SHA256SUMS.txt`.
 
-Windows installers are signed, and macOS apps are signed with a Developer ID and
-notarized by Apple, so neither should show an "unknown publisher" warning. If you
-see one, don't run the file, and report it in Issues.
+Signed Windows installers and notarized macOS apps don't show an "unknown
+publisher" warning. The current macOS build is not notarized yet (see Install).
 
 ## Install
 
 **Windows:** run the `.exe` and follow the installer.
 
-**macOS:** open the `.dmg` and drag **MeetMind** into Applications. On first use,
-allow Screen Recording and Microphone access in System Settings → Privacy & Security.
+**macOS:** unzip the download, open the `.dmg` and drag **MeetMind** into Applications.
+The current macOS build is not notarized yet, so the first time you open it macOS
+says it can't verify the developer: go to System Settings → Privacy & Security and
+click **Open Anyway**. Then allow Screen Recording and Microphone access there.
 
 **Debian/Ubuntu:** `sudo apt install ./MeetMind-Linux-amd64.deb`
 
