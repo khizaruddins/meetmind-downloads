@@ -7,14 +7,6 @@ and attached to [Releases](https://github.com/khizaruddins/meetmind-downloads/re
 
 ## Download the latest version
 
-| Platform | Download |
-|---|---|
-| 🪟 Windows 10/11 (x64) | [MeetMind-Windows-x64-Setup.exe](https://github.com/khizaruddins/meetmind-downloads/releases/latest/download/MeetMind-Windows-x64-Setup.exe) |
-| 🍎 macOS, Apple Silicon (M1 and later) | [MeetMind-macOS-arm64.dmg](https://github.com/khizaruddins/meetmind-downloads/releases/latest/download/MeetMind-macOS-arm64.dmg) |
-| 🍎 macOS, Intel | [MeetMind-macOS-x64.dmg](https://github.com/khizaruddins/meetmind-downloads/releases/latest/download/MeetMind-macOS-x64.dmg) |
-| 🐧 Linux, Debian/Ubuntu 22.04 | [MeetMind-Linux-amd64.deb](https://github.com/khizaruddins/meetmind-downloads/releases/latest/download/MeetMind-Linux-amd64.deb) |
-| 🐧 Linux, any distro | [MeetMind-Linux-x86_64.AppImage](https://github.com/khizaruddins/meetmind-downloads/releases/latest/download/MeetMind-Linux-x86_64.AppImage) |
-
 These links always point at the newest published release. Older versions are on the
 [Releases page](https://github.com/khizaruddins/meetmind-downloads/releases).
 
